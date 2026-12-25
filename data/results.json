@@ -1,0 +1,42 @@
+{
+  "problem": 291,
+  "title": "Dual-verified exact count G(N) of n <= N with gcd(num(H_n), lcm(1..n)) = 1 through N = 10^11",
+  "baseline": {
+    "source": "David Balsa (erdosproblemaday.com/submission/0mdpkn)",
+    "N": 10000000000,
+    "G_N": 421152353
+  },
+  "frontier": {
+    "N": 100000000000,
+    "extension_factor": 10,
+    "G_N": 8259716820,
+    "density_G_N_over_N": 0.0825971682,
+    "total_prime_digit_hits": 77702,
+    "merged_bad_intervals": 6885,
+    "hit_fnv64": "8ebaf9d69dcaa54a",
+    "engine_a": {
+      "algorithm": "64-bit Barrett fastmod + odd segmented sieve + split D=74 (P_MAX=1,333,333,333)",
+      "odd_primes_checked": 66816010,
+      "recurrence_steps": 54693095396,
+      "elapsed_s": 103.753
+    },
+    "engine_b": {
+      "algorithm": "32-bit Montgomery REDC + Wheel-6 segmented sieve + split D=50 (P_MAX=1,960,784,313)",
+      "odd_primes_checked": 96390394,
+      "elapsed_s": 108.970
+    }
+  },
+  "decades": [
+    {"X": 10, "G": 7},
+    {"X": 100, "G": 37},
+    {"X": 1000, "G": 145},
+    {"X": 10000, "G": 2641},
+    {"X": 100000, "G": 20128},
+    {"X": 1000000, "G": 138902},
+    {"X": 10000000, "G": 615233},
+    {"X": 100000000, "G": 10323214},
+    {"X": 1000000000, "G": 80019593},
+    {"X": 10000000000, "G": 421152353},
+    {"X": 100000000000, "G": 8259716820}
+  ]
+}
