@@ -1,6 +1,10 @@
 {
   "problem": 291,
-  "title": "Dual-verified exact count G(N) of n <= N with gcd(num(H_n), lcm(1..n)) = 1 through N = 10^11",
+  "title": "Independent dual-engine confirmation of exact count G(N) of n <= N with gcd(num(H_n), lcm(1..n)) = 1 through N = 10^11",
+  "prior_work": {
+    "tian_zenodo": "Tian's Zenodo record (11 November 2026, covers 10^11)",
+    "epad_wfnxfd": "EPAD reader census https://erdosproblemaday.com/submission/wfnxfd (25 December 2026, covers ~1.7e12)"
+  },
   "baseline": {
     "source": "David Balsa (erdosproblemaday.com/submission/0mdpkn)",
     "N": 10000000000,
@@ -8,7 +12,7 @@
   },
   "frontier": {
     "N": 100000000000,
-    "extension_factor": 10,
+    "status": "independent dual-engine confirmation (range already covered by Tian's Zenodo record and EPAD wfnxfd)",
     "G_N": 8259716820,
     "density_G_N_over_N": 0.0825971682,
     "total_prime_digit_hits": 77702,

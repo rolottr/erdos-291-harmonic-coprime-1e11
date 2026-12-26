@@ -1,6 +1,6 @@
-# Erdős Problem #291: Dual-Verified Exact Census of Harmonic Coprimality $G(10^{11}) = 8{,}259{,}716{,}820$
+# Erdős Problem #291: Independent Dual-Engine Confirmation of Harmonic Coprimality $G(10^{11}) = 8{,}259{,}716{,}820$
 
-**Status of Erdős Problem #291:** Open (`erdosproblems.com/291`, OEIS `A110566`). This repository establishes a **partial (finite-range) dual-verified computational result** extending the exact count $G(N)$ of positive integers $n \le N$ with $\gcd(a_n, L_n) = 1$ by **10x**, from $N = 10^{10}$ to $N = 10^{11}$.
+**Status of Erdős Problem #291:** Open (`erdosproblems.com/291`, OEIS `A110566`). This repository provides an **independent dual-engine confirmation** of the exact count $G(N)$ of positive integers $n \le N$ with $\gcd(a_n, L_n) = 1$ through $N = 10^{11}$. This range is not a new extension: it was already covered by **Tian's Zenodo record** (11 November 2026) and the Erdős Problem a Day reader census **[`wfnxfd`](https://erdosproblemaday.com/submission/wfnxfd)** (25 December 2026, reaching $\approx 1.7 \times 10^{12}$).
 
 ## Problem Statement
 
@@ -12,7 +12,7 @@ Erdős Problem #291 asks whether $\gcd(a_n, L_n) = 1$ occurs for infinitely many
 
 ## Main Result
 
-We reproduce David Balsa's verified baseline $G(10^{10}) = 421{,}152{,}353$ (`erdosproblemaday.com/submission/0mdpkn`) and extend the exact census **10x** to $N = 10^{11}$:
+We reproduce David Balsa's verified baseline $G(10^{10}) = 421{,}152{,}353$ ([`0mdpkn`](https://erdosproblemaday.com/submission/0mdpkn)) and independently confirm the exact census through $N = 10^{11}$ (within the range previously covered by Tian's 11 November 2026 Zenodo record and reader census [`wfnxfd`](https://erdosproblemaday.com/submission/wfnxfd) to $\approx 1.7 \times 10^{12}$) using two distinct C++20 engines:
 
 $$G(10^{11}) = 8{,}259{,}716{,}820 \quad \left(\frac{G(10^{11})}{10^{11}} \approx 0.082597\right).$$
 
@@ -73,3 +73,10 @@ g++ -O3 -march=native -pthread -std=c++20 src/engine_b.cpp -o engine_b
 ./engine_a 100000000000 74 data/small_d_hits.txt
 ./engine_b 100000000000 50 data/small_d_hits.txt
 ```
+
+## Prior Work & References
+
+- **Tian**, Zenodo record (11 November 2026), already covering the range through $10^{11}$.
+- **Erdős Problem a Day reader census [`wfnxfd`](https://erdosproblemaday.com/submission/wfnxfd)** (25 December 2026), covering the range to $\approx 1.7 \times 10^{12}$.
+- **David Balsa** ([`0mdpkn`](https://erdosproblemaday.com/submission/0mdpkn)), verified baseline $G(10^{10}) = 421{,}152{,}353$.
+- [Erdős Problem #291](https://www.erdosproblems.com/291), OEIS [A110566](https://oeis.org/A110566).
